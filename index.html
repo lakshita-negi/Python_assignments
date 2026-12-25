@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#191719">
+  <title>Python Assignments | Lakshita Negi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+  <script src="assignments.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+  <a class="brand" href="#top">PYTHON<span>.</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#assignments">Assignments</a>
+  </nav>
+  <span class="nav-label">STUDENT ARCHIVE / 2026</span>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">PYTHON PROGRAMMING · PRACTICAL ARCHIVE</p>
+      <h1>Python<br><span>Assignments.</span></h1>
+      <p class="hero-description">
+        Learning Python, one assignment at a time.
+      </p>
+      <a class="hero-link" href="#about">EXPLORE THE ARCHIVE <span>↓</span></a>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="section-heading">
+      <p class="eyebrow">01 / ABOUT THE ARCHIVE</p>
+      <h2>A collection of<br><span>learning in progress.</span></h2>
+    </div>
+
+    <div class="about-content">
+      <div>
+        <p class="about-kicker">PYTHON ASSIGNMENTS</p>
+        <p class="about-description">
+          This archive contains 20 Python programming assignments
+          covering fundamental concepts such as conditional statements,
+          loops, arithmetic operations, functions, strings, lists,
+          patterns, dictionaries, regular expressions, and file handling.
+        </p>
+      </div>
+
+      <div class="profile-details">
+        <div><span>NAME</span><strong>Lakshita Negi</strong></div>
+        <div><span>SUBJECT</span><strong>Python Programming</strong></div>
+        <div><span>ASSIGNMENTS</span><strong>20 Programs</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="assignments section" id="assignments">
+    <div class="assignment-heading">
+      <div>
+        <p class="eyebrow">02 / THE COLLECTION</p>
+        <h2>All <span>Assignments.</span></h2>
+        <p class="section-description">
+          Explore the complete collection of Python practical programs.
+        </p>
+      </div>
+      <div class="total-count">
+        <strong id="total-count">20</strong>
+        <span>PROGRAMS</span>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="search-input" type="search"
+          placeholder="Search assignments..." aria-label="Search assignments">
+        <kbd>SEARCH</kbd>
+      </div>
+
+      <select id="category-filter" aria-label="Filter by category">
+        <option value="all">All Assignments</option>
+      </select>
+
+      <select id="sort-filter" aria-label="Sort assignments">
+        <option value="asc">Oldest First</option>
+        <option value="desc">Newest First</option>
+        <option value="az">Title A–Z</option>
+        <option value="za">Title Z–A</option>
+      </select>
+    </div>
+
+    <div class="results-line">
+      <span id="result-count">Showing 20 assignments</span>
+      <span>PYTHON / 2026</span>
+    </div>
+
+    <div class="assignment-grid" id="assignment-grid"></div>
+
+    <div class="empty-state" id="empty-state" hidden>
+      <span>∅</span>
+      <h3>No assignments found.</h3>
+      <p>Try another search term or category.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">PYTHON<span>.</span></div>
+  <p>Learning Python, one assignment at a time.</p>
+  <span>© 2026 LAKSHITA NEGI</span>
+</footer>
+
+<!-- CODE MODAL -->
+<div class="modal-overlay" id="code-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true"
+       aria-labelledby="modal-title">
+    <div class="modal-header">
+      <div>
+        <p class="eyebrow" id="modal-meta">ASSIGNMENT 01</p>
+        <h2 id="modal-title">Assignment title</h2>
+      </div>
+      <button class="icon-button" id="close-modal"
+        aria-label="Close modal">✕</button>
+    </div>
+
+    <p class="modal-description" id="modal-description"></p>
+
+    <div class="code-toolbar">
+      <span>PYTHON SOURCE CODE</span>
+      <div>
+        <button class="small-button" id="copy-code">COPY CODE</button>
+        <button class="small-button run-button" id="run-code">▶ RUN CODE</button>
+      </div>
+    </div>
+
+    <pre class="code-container"><code id="modal-code"></code></pre>
+
+    <div class="run-output" id="run-output" hidden>
+      <div class="output-heading">
+        <span>EXECUTION OUTPUT</span>
+        <button id="clear-output">CLEAR</button>
+      </div>
+      <pre id="output-content"></pre>
+    </div>
+
+    <p class="modal-footer" id="modal-filename"></p>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+</div>
+
+</body>
+</html>
